@@ -100,7 +100,21 @@ export default function Footer() {
           </div>
         </div>
 
-        <div className="mt-10 rounded-2xl border border-clay/30 bg-clay/5 px-4 py-3.5">
+        <div className="mt-10 rounded-2xl border border-emerald-200 bg-emerald-soft px-4 py-4 flex flex-wrap items-center justify-between gap-3">
+          <div>
+            <p className="text-[10px] font-semibold uppercase tracking-[0.16em] text-emerald-700">
+              Built by
+            </p>
+            <p className="mt-1 text-sm font-bold text-ink">
+              Alfred Maboa <span className="text-emerald-600">·</span> Gift Zunguza
+            </p>
+          </div>
+          <span className="data-tabular text-[10px] font-medium text-emerald-700">
+            Smart Farm · NASA Space Apps 2026
+          </span>
+        </div>
+
+        <div className="mt-4 rounded-2xl border border-clay/30 bg-clay/5 px-4 py-3.5">
           <p className="text-xs leading-relaxed text-ink-2">
             <strong>Smart Farm is a decision-support tool.</strong> It reveals patterns and possibilities from NASA
             Earth observations — it does not replace farmer judgement, local agricultural expertise, soil tests, or

@@ -634,8 +634,13 @@ body {
 
 .close-foot {
   margin: 2rem 0 0;
-  font-size: 0.75rem;
-  color: rgba(241, 245, 249, 0.42);
+  font-size: 0.8rem;
+  color: rgba(241, 245, 249, 0.68);
+}
+
+.close-foot strong {
+  color: #ffffff;
+  font-weight: 700;
 }
 
 /* ---------- nav dots ------------------------------------------------------ */
